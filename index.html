@@ -80,27 +80,103 @@
           "@type": "OfferCatalog",
           "name": "Serviços",
           "itemListElement": [
-            { "@type": "OfferCatalog", "name": "Cabelo", "itemListElement": [
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cortes" } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Coloração" } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mechas e morena iluminada" } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Progressiva, selagem e botox" } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Penteados" } }
-            ] },
-            { "@type": "OfferCatalog", "name": "Unhas", "itemListElement": [
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Alongamento" } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Esmaltação" } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Nail art" } }
-            ] },
-            { "@type": "OfferCatalog", "name": "Maquiagem", "itemListElement": [
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Maquiagem profissional" } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Aulas de automaquiagem" } }
-            ] },
-            { "@type": "OfferCatalog", "name": "Sobrancelhas e Estética", "itemListElement": [
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Design de sobrancelhas" } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Brow lamination" } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Limpeza de pele" } }
-            ] }
+            {
+              "@type": "OfferCatalog",
+              "name": "Cabelo",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": { "@type": "Service", "name": "Cortes" }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": { "@type": "Service", "name": "Coloração" }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Mechas e morena iluminada"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Progressiva, selagem e botox"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": { "@type": "Service", "name": "Penteados" }
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Unhas",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": { "@type": "Service", "name": "Alongamento" }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": { "@type": "Service", "name": "Esmaltação" }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": { "@type": "Service", "name": "Nail art" }
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Maquiagem",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Maquiagem profissional"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Aulas de automaquiagem"
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Sobrancelhas e Estética",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Design de sobrancelhas"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Brow lamination"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Limpeza de pele"
+                  }
+                }
+              ]
+            }
           ]
         }
       }
@@ -123,11 +199,15 @@
         <img src="img/logo.png" alt="" />
       </div>
       <div class="borboleta"><span></span><span></span></div>
-      <p class="splash-pular">toque para entrar</p>
     </div>
 
     <header class="topo">
-      <a href="#inicio" class="marca" aria-label="Studio Rubia Carneiro – início">Rubia Carneiro <span>Studio</span></a>
+      <a
+        href="#inicio"
+        class="marca"
+        aria-label="Studio Rubia Carneiro – início"
+        >Rubia Carneiro <span>Studio</span></a
+      >
       <nav aria-label="Navegação principal">
         <a href="#servicos">Serviços</a>
         <a href="#galeria">Galeria</a>
@@ -162,15 +242,16 @@
           <p class="sobretitulo">São José dos Pinhais · PR</p>
           <h1 id="titulo-inicio">Sua beleza, <em>do seu jeito</em></h1>
           <p>
-            Cabelo, maquiagem, unhas, sobrancelhas e estética em um só lugar, no
-            Centro.
+            Cabelo, maquiagem, unhas, sobrancelhas e estética em um só lugar.
           </p>
           <a
             class="botao"
             target="_blank"
             rel="noopener noreferrer"
             href="https://wa.me/5541988129097?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio."
-            >Agendar pelo WhatsApp<span class="sr-only"> (abre em nova aba)</span></a
+            >Agendar pelo WhatsApp<span class="sr-only">
+              (abre em nova aba)</span
+            ></a
           >
         </div>
       </section>
@@ -252,8 +333,7 @@
 
       <section id="galeria" aria-labelledby="titulo-galeria">
         <h2 class="revelar" id="titulo-galeria">Galeria</h2>
-        <p class="galeria-intro revelar">
-        </p>
+        <p class="galeria-intro revelar"></p>
 
         <div
           class="reel revelar"
@@ -262,7 +342,11 @@
           aria-label="Fotos de trabalhos do studio"
         >
           <div class="reel-trilho">
-            <button type="button" class="reel-card" aria-label="Ampliar foto: Unhas nude com nail art branca e glitter">
+            <button
+              type="button"
+              class="reel-card"
+              aria-label="Ampliar foto: Unhas nude com nail art branca e glitter"
+            >
               <img
                 src="img/galeria/unhas-01.jpg"
                 alt="Unhas nude com nail art branca e glitter"
@@ -270,7 +354,11 @@
                 draggable="false"
               />
             </button>
-            <button type="button" class="reel-card" aria-label="Ampliar foto: Noiva com maquiagem e penteado semipreso com ondas">
+            <button
+              type="button"
+              class="reel-card"
+              aria-label="Ampliar foto: Noiva com maquiagem e penteado semipreso com ondas"
+            >
               <img
                 src="img/galeria/noiva-01.jpg"
                 alt="Noiva com maquiagem e penteado semipreso com ondas"
@@ -278,7 +366,11 @@
                 draggable="false"
               />
             </button>
-            <button type="button" class="reel-card" aria-label="Ampliar foto: Cabelo curto com coloração vermelho marsala">
+            <button
+              type="button"
+              class="reel-card"
+              aria-label="Ampliar foto: Cabelo curto com coloração vermelho marsala"
+            >
               <img
                 src="img/galeria/cabelo-02.jpg"
                 alt="Cabelo curto com coloração vermelho marsala"
@@ -286,7 +378,11 @@
                 draggable="false"
               />
             </button>
-            <button type="button" class="reel-card" aria-label="Ampliar foto: Maquiagem com sombra rosada e delineado">
+            <button
+              type="button"
+              class="reel-card"
+              aria-label="Ampliar foto: Maquiagem com sombra rosada e delineado"
+            >
               <img
                 src="img/galeria/maquiagem-02.jpg"
                 alt="Maquiagem com sombra rosada e delineado"
@@ -294,7 +390,11 @@
                 draggable="false"
               />
             </button>
-            <button type="button" class="reel-card" aria-label="Ampliar foto: Unhas prateadas com estrelas pretas">
+            <button
+              type="button"
+              class="reel-card"
+              aria-label="Ampliar foto: Unhas prateadas com estrelas pretas"
+            >
               <img
                 src="img/galeria/unhas-02.jpg"
                 alt="Unhas prateadas com estrelas pretas"
@@ -302,15 +402,13 @@
                 draggable="false"
               />
             </button>
-            <button type="button" class="reel-card" aria-label="Ampliar foto: Sobrancelha após brow lamination">
-              <img
-                src="img/galeria/sobrancelha-01.jpg"
-                alt="Sobrancelha após brow lamination"
-                loading="lazy"
-                draggable="false"
-              />
+              
             </button>
-            <button type="button" class="reel-card" aria-label="Ampliar foto: Cabelo longo castanho liso com mechas violeta">
+            <button
+              type="button"
+              class="reel-card"
+              aria-label="Ampliar foto: Cabelo longo castanho liso com mechas violeta"
+            >
               <img
                 src="img/galeria/cabelo-01.jpg"
                 alt="Cabelo longo castanho liso com mechas violeta"
@@ -318,7 +416,11 @@
                 draggable="false"
               />
             </button>
-            <button type="button" class="reel-card" aria-label="Ampliar foto: Unhas marsala com folhas desenhadas">
+            <button
+              type="button"
+              class="reel-card"
+              aria-label="Ampliar foto: Unhas marsala com folhas desenhadas"
+            >
               <img
                 src="img/galeria/unhas-03.jpg"
                 alt="Unhas marsala com folhas desenhadas"
@@ -326,7 +428,11 @@
                 draggable="false"
               />
             </button>
-            <button type="button" class="reel-card" aria-label="Ampliar foto: Maquiagem com batom vermelho e coque">
+            <button
+              type="button"
+              class="reel-card"
+              aria-label="Ampliar foto: Maquiagem com batom vermelho e coque"
+            >
               <img
                 src="img/galeria/maquiagem-01.jpg"
                 alt="Maquiagem com batom vermelho e coque"
@@ -334,7 +440,11 @@
                 draggable="false"
               />
             </button>
-            <button type="button" class="reel-card" aria-label="Ampliar foto: Unhas em efeito gel verde e lilás">
+            <button
+              type="button"
+              class="reel-card"
+              aria-label="Ampliar foto: Unhas em efeito gel verde e lilás"
+            >
               <img
                 src="img/galeria/unhas-04.jpg"
                 alt="Unhas em efeito gel verde e lilás"
@@ -342,15 +452,13 @@
                 draggable="false"
               />
             </button>
-            <button type="button" class="reel-card" aria-label="Ampliar foto: Penteado em cabelo curto com maquiagem">
-              <img
-                src="img/galeria/penteado-01.jpg"
-                alt="Penteado em cabelo curto com maquiagem"
-                loading="lazy"
-                draggable="false"
-              />
+            
             </button>
-            <button type="button" class="reel-card" aria-label="Ampliar foto: Unhas em tons de marrom com estampa de tigre">
+            <button
+              type="button"
+              class="reel-card"
+              aria-label="Ampliar foto: Unhas em tons de marrom com estampa de tigre"
+            >
               <img
                 src="img/galeria/unhas-05.jpg"
                 alt="Unhas em tons de marrom com estampa de tigre"
@@ -360,14 +468,16 @@
             </button>
           </div>
         </div>
-       
+
         <p class="centro">
           <a
             class="botao contorno"
             target="_blank"
             rel="noopener noreferrer"
             href="https://www.instagram.com/studio_rubia_carneiro/"
-            >Ver mais no Instagram<span class="sr-only"> (abre em nova aba)</span></a
+            >Ver mais no Instagram<span class="sr-only">
+              (abre em nova aba)</span
+            ></a
           >
         </p>
       </section>
@@ -411,8 +521,10 @@
                     <path
                       d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"
                     />
-                    <circle cx="12" cy="9.5" r="2.5" /></svg
-                ></span>
+                    <circle cx="12" cy="9.5" r="2.5" />
+                  </svg>
+                  ></span
+                >
                 <address>
                   <strong>Endereço</strong>R. Veríssimo Marques, 1353 –
                   Centro<br />São José dos Pinhais – PR, 83005-410
@@ -423,8 +535,9 @@
                   ><svg viewBox="0 0 24 24">
                     <path
                       d="M5 3.5h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.6 6.6l1.4-2.3 4.5 1.8V19a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3 5.5a2 2 0 0 1 2-2Z"
-                    /></svg
-                ></span>
+                    />
+                  </svg>
+                </span>
                 <div>
                   <strong>Telefone</strong
                   ><a href="tel:+554136196967">(41) 3619-6967</a>
@@ -435,8 +548,9 @@
                   ><svg viewBox="0 0 24 24">
                     <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
                     <circle cx="12" cy="12" r="4" />
-                    <circle cx="17" cy="7" r=".6" fill="currentColor" /></svg
-                ></span>
+                    <circle cx="17" cy="7" r=".6" fill="currentColor" />
+                  </svg>
+                </span>
                 <div>
                   <strong>Instagram</strong
                   ><a
@@ -451,10 +565,11 @@
                 <span class="ico" aria-hidden="true"
                   ><svg viewBox="0 0 24 24">
                     <circle cx="12" cy="12" r="8.5" />
-                    <path d="M12 7.5V12l3 2" /></svg
-                ></span>
+                    <path d="M12 7.5V12l3 2" />
+                  </svg>
+                </span>
                 <div>
-                  <strong>Horário</strong>Consulte e agende pelo WhatsApp
+                  <strong>Horário</strong>Terça a Sábado: 09:00 as 19:00
                 </div>
               </li>
             </ul>
@@ -470,7 +585,9 @@
               target="_blank"
               rel="noopener noreferrer"
               href="https://www.google.com/maps/dir/?api=1&amp;destination=R.+Ver%C3%ADssimo+Marques,+1353,+Centro,+S%C3%A3o+Jos%C3%A9+dos+Pinhais+-+PR"
-              >Como chegar<span class="sr-only"> (abre o Google Maps em nova aba)</span></a
+              >Como chegar<span class="sr-only">
+                (abre o Google Maps em nova aba)</span
+              ></a
             >
           </div>
         </div>

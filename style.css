@@ -225,6 +225,65 @@ h1 em {
   margin-top: 0.3rem;
   opacity: 0.75;
 }
+.horarios {
+  max-width: 700px;
+  margin: 2.5rem auto 0;
+  overflow: hidden;
+  border: 1px solid #eadccd;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.72);
+}
+.horarios-titulo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #eadccd;
+  background: var(--cartao);
+  color: var(--cobre);
+}
+.horarios-titulo span {
+  font-size: 1.35rem;
+  line-height: 1;
+}
+.horarios-titulo h3 {
+  margin: 0;
+  font-family: var(--fonte-destaque);
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+.horarios-lista {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+  margin: 0;
+  padding: 0.65rem 1.25rem;
+}
+.horarios-lista div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.55rem 0.65rem;
+  border-bottom: 1px dashed #eadccd;
+}
+.horarios-lista div:nth-last-child(-n+2) {
+  border-bottom: 0;
+}
+.horarios-lista dt,
+.horarios-lista dd {
+  margin: 0;
+  font-size: 0.88rem;
+}
+.horarios-lista dt {
+  color: var(--texto);
+}
+.horarios-lista dd {
+  color: var(--cobre);
+  font-weight: 600;
+  white-space: nowrap;
+}
 .servicos a {
   text-decoration: none;
   font-weight: 500;
@@ -420,6 +479,16 @@ h1 em {
 }
 
 @media (max-width: 480px) {
+  .horarios-lista {
+    grid-template-columns: 1fr;
+    padding: 0.45rem 1rem;
+  }
+  .horarios-lista div:nth-last-child(2) {
+    border-bottom: 1px dashed #eadccd;
+  }
+  .horarios-titulo h3 {
+    font-size: 1.25rem;
+  }
   .contato-info {
     padding: 1.1rem;
   }
