@@ -1,0 +1,1008 @@
+:root {
+  --fundo: #fbf7f2;
+  --cartao: #ffffff;
+  --texto: #3b2b22;
+  --cobre: #a8683a;
+  --dourado: #d9ad7c;
+  --escuro: #2a1d16;
+  /* Beausite Classic é paga (Fatype). Sem os arquivos na pasta fonts/, usa DM Sans. */
+  --fonte: "Beausite Classic", "DM Sans", sans-serif;
+  --fonte-destaque: "Cormorant Garamond", serif;
+}
+
+/* Coloque os arquivos licenciados em fonts/ com estes nomes para ativar a Beausite */
+@font-face {
+  font-family: "Beausite Classic";
+  src:
+    local("Beausite Classic"),
+    url("fonts/BeausiteClassic-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Beausite Classic";
+  src:
+    local("Beausite Classic Medium"),
+    url("fonts/BeausiteClassic-Medium.woff2") format("woff2");
+  font-weight: 500 700;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--fundo);
+  color: var(--texto);
+  font: 400 1rem/1.7 var(--fonte);
+}
+
+h1,
+h2,
+h3,
+.marca {
+  font-family: var(--fonte);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+h1 em,
+.marca span {
+  font-family: var(--fonte-destaque);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+a {
+  color: var(--cobre);
+}
+
+.topo {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.9rem 6vw;
+  background: #fff;
+  border-bottom: 1px solid #eadccd;
+}
+.marca {
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: var(--texto);
+}
+.marca span {
+  color: var(--cobre);
+  font-style: italic;
+}
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+nav a {
+  color: var(--texto);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+nav a:hover {
+  color: var(--cobre);
+}
+
+section {
+  padding: 4.5rem 6vw;
+  scroll-margin-top: 4rem;
+}
+h2 {
+  text-align: center;
+  font-size: 2.6rem;
+  margin-bottom: 2.5rem;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: calc(100vh - 4rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem 4rem;
+  background: #fff;
+  text-align: center;
+}
+.hero > div,
+.hero-logo {
+  position: relative;
+  z-index: 1;
+}
+.hero > div {
+  max-width: 460px;
+}
+.hero-logo {
+  width: min(400px, 90vw);
+  height: auto;
+  border-radius: 50%;
+  mix-blend-mode: multiply;
+  animation: flutuar 6s ease-in-out infinite;
+}
+.sobretitulo {
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--cobre);
+}
+h1 {
+  font-size: clamp(2.6rem, 6vw, 4rem);
+  margin: 0.5rem 0 1rem;
+}
+h1 em {
+  color: var(--cobre);
+}
+
+.botao {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.85rem 2rem;
+  border-radius: 50px;
+  border: 1px solid var(--cobre);
+  background: var(--cobre);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+.botao:hover {
+  background: var(--escuro);
+  border-color: var(--escuro);
+  color: #fff;
+}
+.botao.contorno {
+  background: transparent;
+  color: var(--cobre);
+}
+.botao.contorno:hover {
+  background: var(--cobre);
+  border-color: var(--cobre);
+  color: #fff;
+}
+.centro {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.servicos {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.servicos {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.servicos article {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.5rem;
+  background: var(--cartao);
+  border: 1px solid #eadccd;
+  border-radius: 16px;
+  text-align: center;
+}
+.servicos h3 {
+  font-size: 1.7rem;
+  color: var(--cobre);
+}
+.servicos ul {
+  flex: 1;
+  list-style: none;
+  margin: 0.8rem 0 1.2rem;
+  font-size: 0.92rem;
+}
+.servicos li {
+  padding: 0.25rem 0;
+  border-bottom: 1px dashed #efe3d6;
+}
+.servicos li:last-child {
+  border-bottom: 0;
+}
+
+.convenio {
+  max-width: 700px;
+  margin: 2.5rem auto 0;
+  padding: 1.2rem 1.5rem;
+  border-left: 3px solid var(--cobre);
+  background: #fff;
+  border-radius: 0 12px 12px 0;
+}
+.convenio small {
+  display: block;
+  margin-top: 0.3rem;
+  opacity: 0.75;
+}
+.servicos a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#galeria {
+  background: var(--escuro);
+  color: #f6ece2;
+}
+#galeria .botao.contorno {
+  color: var(--dourado);
+  border-color: var(--dourado);
+}
+#galeria .botao.contorno:hover {
+  background: var(--dourado);
+  color: var(--escuro);
+}
+
+/* ---------- CONTATO ---------- */
+#contato {
+  background:
+    radial-gradient(
+      600px circle at 0% 0%,
+      rgba(217, 173, 124, 0.18),
+      transparent 60%
+    ),
+    radial-gradient(
+      500px circle at 100% 100%,
+      rgba(168, 104, 58, 0.1),
+      transparent 60%
+    ),
+    var(--fundo);
+  position: relative;
+  overflow: hidden;
+}
+/* conteúdo do contato fica por cima dos brilhos */
+#contato > :not(.brilhos) {
+  position: relative;
+  z-index: 1;
+}
+#contato h2 {
+  margin-bottom: 1rem;
+}
+.contato-intro {
+  text-align: center;
+  text-wrap: balance;
+  max-width: 520px;
+  margin: 0 auto 2.5rem;
+  opacity: 0.8;
+}
+
+.contato {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  max-width: 1050px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.contato-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  padding: 1.6rem;
+  background: var(--cartao);
+  border: 1px solid #eadccd;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px -25px rgba(168, 104, 58, 0.35);
+}
+
+.ico {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #f6ece2;
+  color: var(--cobre);
+}
+.ico svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Destaque do WhatsApp */
+.contato-whats {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 1.3rem;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--escuro), #4a3022);
+  color: #f6ece2;
+  text-decoration: none;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+.contato-whats .ico {
+  background: linear-gradient(135deg, var(--dourado), var(--cobre));
+  color: #fff;
+  width: 50px;
+  height: 50px;
+}
+.contato-whats-texto {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+.contato-whats small {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--dourado);
+}
+.contato-whats strong {
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+.contato-whats .seta {
+  font-size: 1.4rem;
+  color: var(--dourado);
+  transition: transform 0.3s;
+}
+.contato-whats:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 35px -15px rgba(42, 29, 22, 0.6);
+}
+.contato-whats:hover .seta {
+  transform: translateX(6px);
+}
+
+.contato-lista {
+  list-style: none;
+}
+.contato-lista li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 0.3rem;
+  border-bottom: 1px dashed #efe3d6;
+  line-height: 1.5;
+}
+.contato-lista li:last-child {
+  border-bottom: 0;
+}
+.contato-lista strong {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--cobre);
+}
+.contato-lista a {
+  color: var(--texto);
+  text-decoration: none;
+  border-bottom: 1px solid var(--dourado);
+  transition: color 0.3s;
+}
+.contato-lista a:hover {
+  color: var(--cobre);
+}
+
+.contato-mapa {
+  display: flex;
+  flex-direction: column;
+  padding: 0.6rem;
+  background: var(--cartao);
+  border: 1px solid #eadccd;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px -25px rgba(168, 104, 58, 0.35);
+}
+.contato-mapa iframe {
+  flex: 1;
+  width: 100%;
+  min-height: 320px;
+  border: 0;
+  border-radius: 14px;
+}
+.contato-mapa .botao {
+  align-self: center;
+  margin: 0.9rem 0 0.5rem;
+}
+
+@media (max-width: 480px) {
+  .contato-info {
+    padding: 1.1rem;
+  }
+  .contato-whats {
+    padding: 1rem;
+    gap: 0.8rem;
+  }
+  .contato-whats small {
+    letter-spacing: 0.08em;
+  }
+  .contato-whats strong {
+    font-size: 1.15rem;
+  }
+  .contato-lista li {
+    align-items: flex-start;
+  }
+}
+
+footer {
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  border-top: 1px solid #eadccd;
+}
+
+/* ================= MOTION ================= */
+
+/* Brilhos dourados e fitas no fundo do topo */
+.brilhos {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.fita {
+  position: absolute;
+  left: 0;
+  bottom: 8%;
+  width: 200%;
+  height: 45%;
+  pointer-events: none;
+}
+.fita path {
+  fill: none;
+  stroke-linecap: round;
+}
+.fita-1 {
+  stroke: #d9ad7c;
+  stroke-width: 2;
+  opacity: 0.7;
+  animation: ondular 14s linear infinite;
+}
+.fita-2 {
+  stroke: #a8683a;
+  stroke-width: 1.2;
+  opacity: 0.4;
+  animation: ondular 22s linear infinite reverse;
+}
+
+@keyframes ondular {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes flutuar {
+  50% {
+    transform: translateY(-12px) rotate(-1.5deg);
+  }
+}
+
+/* Botão com reflexo passando */
+.botao {
+  position: relative;
+  overflow: hidden;
+}
+.botao::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(
+    100deg,
+    transparent,
+    rgba(255, 255, 255, 0.45),
+    transparent
+  );
+  transform: skewX(-20deg);
+  animation: reflexo 4s ease-in-out infinite;
+}
+@keyframes reflexo {
+  0%,
+  60% {
+    left: -60%;
+  }
+  100% {
+    left: 130%;
+  }
+}
+
+/* Elementos aparecem ao rolar */
+.revelar {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 0.9s ease,
+    transform 0.9s ease;
+}
+.revelar.visivel {
+  opacity: 1;
+  transform: none;
+}
+/* ---------- HOVER DOS CARDS DE SERVIÇO ---------- */
+.servicos article {
+  --mx: 50%;
+  --my: 50%;
+  --rx: 0deg;
+  --ry: 0deg;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition:
+    opacity 0.9s ease,
+    transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.4s,
+    border-color 0.4s;
+}
+/* Luz dourada que segue o mouse */
+.servicos article::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(
+    260px circle at var(--mx) var(--my),
+    rgba(217, 173, 124, 0.28),
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+/* Linha dourada que cresce no topo */
+.servicos article::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    var(--cobre),
+    var(--dourado),
+    var(--cobre)
+  );
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s cubic-bezier(0.7, 0, 0.2, 1);
+}
+.servicos h3 {
+  transition:
+    transform 0.4s,
+    letter-spacing 0.4s;
+}
+.servicos li {
+  transition:
+    transform 0.35s ease,
+    color 0.35s;
+}
+.servicos article > a {
+  display: inline-block;
+  transition:
+    transform 0.3s,
+    letter-spacing 0.3s;
+}
+
+.servicos article.visivel:hover {
+  transform: perspective(900px) rotateX(var(--rx)) rotateY(var(--ry))
+    translateY(-10px);
+  transition:
+    opacity 0.9s ease,
+    transform 0.15s ease-out,
+    box-shadow 0.4s,
+    border-color 0.4s;
+  box-shadow: 0 25px 45px -15px rgba(168, 104, 58, 0.35);
+  border-color: var(--dourado);
+}
+.servicos article:hover::before {
+  opacity: 1;
+}
+.servicos article:hover::after {
+  transform: scaleX(1);
+}
+.servicos article:hover h3 {
+  transform: scale(1.06);
+  letter-spacing: -0.01em;
+}
+.servicos article:hover li {
+  transform: translateX(6px);
+}
+.servicos article:hover li:nth-child(2) {
+  transition-delay: 0.05s;
+}
+.servicos article:hover li:nth-child(3) {
+  transition-delay: 0.1s;
+}
+.servicos article:hover li:nth-child(4) {
+  transition-delay: 0.15s;
+}
+.servicos article:hover li:nth-child(5) {
+  transition-delay: 0.2s;
+}
+.servicos article:hover > a {
+  transform: translateX(8px);
+  letter-spacing: 0.04em;
+}
+
+/* ---------- GALERIA: CARROSSEL CURVO ---------- */
+#galeria {
+  overflow: hidden;
+}
+#galeria h2 {
+  margin-bottom: 0.8rem;
+}
+.galeria-intro {
+  text-align: center;
+  opacity: 0.75;
+  margin: 0 auto 2.2rem;
+  max-width: 480px;
+  text-wrap: balance;
+}
+
+.reel {
+  --card: clamp(170px, 19vw, 250px);
+  position: relative;
+  margin: 0 -6vw; /* ocupa a largura toda da tela */
+  padding: 2.5rem 0;
+  perspective: 1100px;
+  touch-action: pan-y; /* no celular: arrastar de lado mexe o carrossel, de cima pra baixo rola a página */
+  cursor: grab;
+  user-select: none;
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 10%,
+    #000 90%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 10%,
+    #000 90%,
+    transparent
+  );
+}
+.reel.arrastando {
+  cursor: grabbing;
+}
+.reel-trilho {
+  display: flex;
+  gap: 18px;
+  width: max-content;
+  transform-style: preserve-3d;
+  will-change: transform;
+  pointer-events: none; /* em 3D o trilho "cobre" metade dos cards; assim o clique chega na foto */
+}
+.reel-card {
+  --rot: 0deg;
+  --esc: 1;
+  position: relative;
+  flex: none;
+  width: var(--card);
+  aspect-ratio: 9 / 14;
+  padding: 0;
+  border: 1px solid rgba(232, 196, 154, 0.35);
+  border-radius: 20px;
+  overflow: hidden;
+  background: #3a2a20;
+  cursor: inherit;
+  transform: rotateY(var(--rot)) scale(var(--esc));
+  pointer-events: auto;
+  box-shadow: 0 25px 45px -22px rgba(0, 0, 0, 0.8);
+  transition:
+    border-color 0.4s,
+    box-shadow 0.4s;
+}
+.reel-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  transition:
+    transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1),
+    filter 0.8s;
+}
+.reel-card::after {
+  /* degradê para a etiqueta ficar legível */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(42, 29, 22, 0.75), transparent 38%);
+  pointer-events: none;
+}
+.reel-card span {
+  position: absolute;
+  z-index: 1;
+  left: 12px;
+  bottom: 12px;
+  padding: 0.3rem 0.8rem 0.3rem 1.7rem;
+  border-radius: 50px;
+  background: rgba(42, 29, 22, 0.55);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(232, 196, 154, 0.45);
+  color: #f6ece2;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+.reel-card span::before {
+  /* pontinho dourado, no lugar do "play" do modelo */
+  content: "";
+  position: absolute;
+  left: 0.7rem;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  margin-top: -3.5px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--dourado), var(--cobre));
+  box-shadow: 0 0 8px rgba(217, 173, 124, 0.9);
+}
+.reel-card:hover {
+  border-color: var(--dourado);
+  box-shadow:
+    0 30px 55px -20px rgba(0, 0, 0, 0.9),
+    0 0 0 1px var(--dourado);
+}
+.reel-card:hover img {
+  transform: scale(1.08);
+  filter: saturate(1.15);
+}
+.reel-card:focus-visible {
+  outline: 2px solid var(--dourado);
+  outline-offset: 4px;
+}
+
+.reel-controles {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.2rem;
+  margin-top: 0.5rem;
+}
+.reel-seta {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid rgba(232, 196, 154, 0.5);
+  background: transparent;
+  color: var(--dourado);
+  font-size: 1.15rem;
+  cursor: pointer;
+  transition:
+    background 0.3s,
+    color 0.3s,
+    transform 0.3s;
+}
+.reel-seta:hover {
+  background: var(--dourado);
+  color: var(--escuro);
+  transform: scale(1.08);
+}
+.reel-dica {
+  font-family: var(--fonte-destaque);
+  font-size: 1.25rem;
+  color: var(--dourado);
+  opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+  .reel {
+    --card: 52vw;
+    padding: 1.8rem 0;
+  }
+  .reel-dica {
+    font-size: 1.1rem;
+  }
+}
+
+/* ================= SPLASH ================= */
+body.carregando {
+  overflow: hidden;
+}
+
+#splash {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(
+    circle at center,
+    #fff 0%,
+    #fbf3ea 60%,
+    #f1e2d1 100%
+  );
+  cursor: pointer;
+  transition:
+    opacity 0.9s ease,
+    visibility 0.9s;
+}
+#splash.saindo {
+  opacity: 0;
+  visibility: hidden;
+}
+#splash > * {
+  grid-area: 1 / 1;
+}
+
+.splash-fio {
+  width: 100%;
+  height: 200px;
+}
+.splash-fio path {
+  fill: none;
+  stroke: url(#ouro);
+  stroke-width: 3;
+  stroke-dasharray: 1600;
+  stroke-dashoffset: 1600;
+  animation: desenhar 1.6s ease-out forwards;
+}
+@keyframes desenhar {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.splash-anel {
+  width: min(340px, 75vw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  clip-path: circle(0% at 50% 50%);
+  animation: abrir 1.2s cubic-bezier(0.7, 0, 0.2, 1) 0.6s forwards;
+  box-shadow:
+    0 0 0 2px #d9ad7c,
+    0 20px 60px rgba(168, 104, 58, 0.25);
+}
+.splash-anel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.15);
+  animation: zoomLogo 2.5s ease-out 0.6s forwards;
+}
+@keyframes abrir {
+  to {
+    clip-path: circle(50% at 50% 50%);
+  }
+}
+@keyframes zoomLogo {
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Borboleta como a da logo */
+.borboleta {
+  display: flex;
+  width: 34px;
+  height: 28px;
+  align-self: start;
+  justify-self: start;
+  animation: voar 3s ease-in-out 0.3s forwards;
+  opacity: 0;
+}
+.borboleta span {
+  flex: 1;
+  background: linear-gradient(135deg, #e8c49a, #a8683a);
+  border-radius: 80% 20% 70% 30%;
+  transform-origin: right center;
+  animation: bater 0.25s ease-in-out infinite alternate;
+}
+.borboleta span + span {
+  transform-origin: left center;
+  border-radius: 20% 80% 30% 70%;
+}
+@keyframes bater {
+  to {
+    transform: scaleX(0.25);
+  }
+}
+@keyframes voar {
+  0% {
+    opacity: 0;
+    transform: translate(-10vw, 70vh) rotate(20deg);
+  }
+  15% {
+    opacity: 1;
+  }
+  50% {
+    transform: translate(40vw, 30vh) rotate(-10deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(72vw, 44vh) rotate(10deg);
+  }
+}
+
+.splash-pular {
+  align-self: end;
+  margin-bottom: 2rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--cobre);
+  opacity: 0;
+  animation: aparecer 0.8s 1.8s forwards;
+}
+@keyframes aparecer {
+  to {
+    opacity: 0.7;
+  }
+}
+
+/* Respeita quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .revelar {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+dialog {
+  margin: auto;
+  border: 0;
+  background: transparent;
+  text-align: center;
+  max-width: 95vw;
+}
+dialog::backdrop {
+  background: rgba(20, 12, 8, 0.9);
+}
+dialog img {
+  max-width: 90vw;
+  max-height: 80vh;
+  border-radius: 12px;
+}
+dialog button {
+  margin-top: 0.8rem;
+  padding: 0.5rem 1.5rem;
+  border: 0;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+/* SEO/acessibilidade: texto só para leitores de tela e <address> sem itálico */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.contato-lista address {
+  font-style: normal;
+}
